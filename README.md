@@ -80,7 +80,6 @@ sudo apt install libgl1 libegl1 libxkbcommon-x11-0 libxcb-cursor0 \
 ## Feedback
 
 Questions and bug reports: [support@simdivo.at](mailto:support@simdivo.at)
-or open an [issue](https://github.com/tmw-soft/simDiVO/issues).
 
 ## License
 
