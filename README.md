@@ -26,6 +26,7 @@ register-transfer level in one tool.
 
 - Simulate and optimize digital circuits
 - Built-in VHDL subset at RTL and behavioral level
+- Export of schematics as structural VHDL
 - FSM editor for state machines
 - CPU simulation up to multi-cycle ARM and RISC-V
 - Waveform window, truth tables and logic minimization
