@@ -1,2 +1,2 @@
 # Simdivo
-Simdivo – Simulator für Digitaltechnik (Downloads)
+simDiVO – Simulator für Digitaltechnik (Downloads)
