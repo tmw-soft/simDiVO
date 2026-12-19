@@ -58,8 +58,8 @@ sha256sum -c simDiVO-5.1.0-linux-x86_64.tar.gz.sha256
 ```
 
 **Requirements:** a 64-bit x86 Linux with a graphical desktop (X11 or
-XWayland) and glibc 2.39 or newer, for example Ubuntu 24.04 or later,
-Debian 13 or Fedora 40 or later. simDiVO is built and tested on Ubuntu 24.04.
+XWayland) and glibc 2.38 or newer, for example Ubuntu 24.04 or later,
+Debian 13 or Fedora 39 or later. simDiVO is built and tested on Ubuntu 24.04.
 
 If simDiVO does not start and reports a missing library or the Qt platform
 plugin "xcb", install these packages (Ubuntu/Debian):
