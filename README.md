@@ -4,15 +4,11 @@
 
 # simDiVO
 
-**From logic gates to RISC-V.**
+**How does a computer really work? Look inside and find out!**
 
-simDiVO (*SIMulation of DIgital circuits, VHDL & Optimization*) is an
-educational tool for understanding digital hardware, from simple
-combinational circuits to multi-cycle ARM and RISC-V CPUs.
+Start with a single logic gate and work your way up to a pipelined RISC-V processor. Draw a circuit, press start and watch every signal change, step by step, right down to the last flip-flop.
 
-Inspired by Logisim, simDiVO adds a built-in VHDL subset, an FSM editor
-and circuit optimization, so students can move from gates to
-register-transfer level in one tool.
+simDiVO (SIMulation of DIgital circuits, VHDL & Optimization) brings it all together in one program: draw circuits, design state machines, optimize logic, write VHDL, and watch multi-cycle and pipelined CPUs modeled on ARM and RISC-V at work. Inspired by Logisim, but it goes much further.
 
 *Pronounced sim-DEE-voh (German speakers say sim-DI-wo). Formerly known as Similar.*
 
