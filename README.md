@@ -27,7 +27,6 @@ simDiVO (SIMulation of DIgital circuits, VHDL & Optimization) brings it all toge
 - CPU simulation up to multi-cycle ARM and RISC-V
 - Waveform window, truth tables and logic minimization
 - Interactive tutorials, English and German user interface
-- Designed for teaching, not production
 
 ## Download
 
@@ -39,18 +38,20 @@ simDiVO (SIMulation of DIgital circuits, VHDL & Optimization) brings it all toge
 ## Installing on Linux
 
 simDiVO for Linux is a self-contained folder: the Qt libraries are included,
-nothing is installed system-wide.
+nothing is installed system-wide. Download the `.tar.gz` (and its `.sha256`)
+from [the latest release](https://github.com/tmw-soft/simDiVO/releases/latest)
+and replace `X.Y.Z` below with its version number:
 
 ```sh
-tar -xzf simDiVO-5.1.0-linux-x86_64.tar.gz
-cd simDiVO-5.1.0
+tar -xzf simDiVO-X.Y.Z-linux-x86_64.tar.gz
+cd simDiVO-X.Y.Z
 ./simdivo
 ```
 
 Optionally check the download first:
 
 ```sh
-sha256sum -c simDiVO-5.1.0-linux-x86_64.tar.gz.sha256
+sha256sum -c simDiVO-X.Y.Z-linux-x86_64.tar.gz.sha256
 ```
 
 **Requirements:** a 64-bit x86 Linux with a graphical desktop (X11 or
@@ -79,7 +80,7 @@ Questions and bug reports: [support@simdivo.at](mailto:support@simdivo.at)
 
 ## License
 
-simDiVO is free for educational, non-commercial use under the terms of its
+simDiVO is free for non-commercial use under the terms of its
 [End-User License Agreement](https://www.simdivo.at) (`licenses/EULA.pdf`
 in the download). The source code of simDiVO is not published.
 
